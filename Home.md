@@ -1,6 +1,6 @@
 Welcome to the UnHookP wiki!
 
-一、文本如何设置
+### 一、文本如何设置
 一般的，文本设置有以下形式：
 
 xml设置：android:text="@string/xxx"
@@ -9,7 +9,7 @@ xml设置：android:text="@string/xxx"
 
 而要做到动态资源更新，也既是若能找到非内置到APP的相同资源名，应该保证这两种设置都能生效。
 
-二、代码设置如何生效
+### 二、代码设置如何生效
 无论是textview.setText(context.getString(R.string.xxx))  或 textview.setText(context.getResource.getString(R.string.xxx)) 或textview.setText(R.string.xxx)的哪种方式，
 
 最终都经过Resource的getText方法获得得到，那么只要能把Resource代理成定义的Resource，并重写getText方法即可。
